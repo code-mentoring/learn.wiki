@@ -1,5 +1,7 @@
 # Welcome to API wiki! 
 
+---
+
 ## 📦 Installation and Setup
 1. **Install Node.js.** Check the website for information on how to install
 2. **Install [Yarn](https://yarnpkg.com/)** Check the website for information on how to install
@@ -16,7 +18,7 @@ your local machine
      username: USER YOU JUST CREATED IN POSTGRESS
      password: PASSWORD YOU USED
     ```
-
+---
 
 ## 🏃🏿‍♂️ Running the project
 
@@ -27,6 +29,8 @@ yarn dev
 ```
 You can then open [http://localhost:4000/graphql](https://localhost:4000/graphql)
 to test the API
+
+---
 
 ## 👏 Credits
 This project is built and maintained by the community of [Code Mentoring](https://codementoring.co).
