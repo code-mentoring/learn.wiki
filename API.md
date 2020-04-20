@@ -1,6 +1,6 @@
 # Welcome to API wiki! 
 
-[**`api`**](packages/api/README.md): The NestJS API package that powers all our data ([api.codementoring.co](https://api.codementoring.co))
+*api* : The NestJS API package that powers all our data ([api.codementoring.co](https://api.codementoring.co))
 ---
 
 ## 📦 Installation and Setup
