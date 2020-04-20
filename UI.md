@@ -1,6 +1,6 @@
 # Welcome to UI side.
 
-[**`UI`**](packages/client/README.md): A React project for all the UI components to live. (Will eventually be reused in the **[WWW/marketing site](https://github.com/code-mentoring/www)**)
+## **ui** : A React project for all the UI components to live. (Will eventually be reused in the **[WWW/marketing site](https://github.com/code-mentoring/www)**)
 
 ## 🎨 Design files
 We use Figma for this project.
