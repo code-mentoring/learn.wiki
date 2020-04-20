@@ -1,5 +1,6 @@
 # Welcome to Client wiki!
 
+[**`client`**](packages/client/README.md): The React package that provides the UI/front-end for the project ([learn.codementoring.co](https://learn.codementoring.co))
 ---
 
 ## 📦 Installation and Setup
