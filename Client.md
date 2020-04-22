@@ -1,4 +1,4 @@
-# Welcome to Client wiki!
+# Welcome to the Client wiki!
 
 *client* : The React package that provides the UI/front-end for the project ([learn.codementoring.co](https://learn.codementoring.co))
 ---
