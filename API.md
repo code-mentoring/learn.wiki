@@ -1,4 +1,4 @@
-# Welcome to API wiki! 
+# Welcome to the API wiki! 
 
 *api* : The NestJS API package that powers all our data ([api.codementoring.co](https://api.codementoring.co))
 ---
