@@ -6,4 +6,4 @@
 
 **Contributing**
 - [Contributing Guidelines](https://github.com/code-mentoring/learn/blob/develop/CONTRIBUTING.md)
-- Working with our branches - Git Flow
+- Working with our branches
