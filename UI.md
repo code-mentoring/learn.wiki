@@ -1,4 +1,4 @@
-# Welcome to UI side.
+# Welcome to the UI wiki.
 
 ## **ui** : A React project for all the UI components to live. (Will eventually be reused in the **[WWW/marketing site](https://github.com/code-mentoring/www)**)
 
