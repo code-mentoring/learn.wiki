@@ -4,6 +4,9 @@
 - [Client](https://github.com/code-mentoring/learn/wiki/Client)
 - [UI](https://github.com/code-mentoring/learn/wiki/ui)
 
+**Issues/PRs**
+- [Issues](https://github.com/code-mentoring/learn/wiki/issues)
+
 **Contributing**
 - [Contributing Guidelines](https://github.com/code-mentoring/learn/blob/develop/CONTRIBUTING.md)
 - [Working with our branches](https://github.com/code-mentoring/learn/wiki/Working-with-our-branches)
