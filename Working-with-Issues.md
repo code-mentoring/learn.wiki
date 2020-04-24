@@ -1,5 +1,3 @@
-# Working with issues
-
 ## ❗️This is a very important step for all PRs ❗️
 
 **When creating a new PR:**
