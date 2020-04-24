@@ -8,6 +8,8 @@
 
 Once it is created, a maintainer :billed_cap:  needs to be requested to review
 
+---
+
 ## ✅ Good PR example
 
 **Title:** `feat: login testing`
@@ -24,6 +26,8 @@ Once it is created, a maintainer :billed_cap:  needs to be requested to review
 - ✅ `title` explains a good synopsis of what the PR does at a glance
 - ✅ Tags the issue correctly with `Fixes #ISSUE_NUMBER`
 - ✅ Describes *high level* points of all the changes in the PR
+
+---
 
 ## ❌ Bad PR example
 
