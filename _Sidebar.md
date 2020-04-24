@@ -5,7 +5,7 @@
 - [UI](https://github.com/code-mentoring/learn/wiki/ui)
 
 **Issues/PRs**
-- [Issues](https://github.com/code-mentoring/learn/wiki/Working-with-Issues)
+- [Creating a new PR](https://github.com/code-mentoring/learn/wiki/Creating-a-new-Pull-Request)
 
 **Contributing**
 - [Contributing Guidelines](https://github.com/code-mentoring/learn/blob/develop/CONTRIBUTING.md)
