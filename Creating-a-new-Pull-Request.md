@@ -10,7 +10,9 @@ Once it is created, a maintainer :billed_cap:  needs to be requested to review
 
 ## ✅ Good PR example
 
-Title: **feat: login testing**
+**Title:** `feat: login testing`
+
+**Description:**
 ```
 - Fixes #100      (when you press #, it gives you an autocomplete)
 - Added tests for `login` mutation
@@ -18,17 +20,29 @@ Title: **feat: login testing**
 - Deleted dummy functions
 ```
 
+### Why is this good?
+- ✅ `title` explains a good synopsis of what the PR does at a glance
+- ✅ Tags the issue correctly with `Fixes #ISSUE_NUMBER`
+- ✅ Describes *high level* points of all the changes in the PR
+
 ## ❌ Bad PR example
 
-Title: **some_changes**
+**Title:** `some_changes`
+
+**Description:**
 ```
 - Fixed tests.     (What tests?? What issue # was it??)
 - General changes. (What changes?? Be specific)
 ```
 
+### Why is this bad?
+- ❌ `title` is generic, and tells us nothing at a glance
+- ❌ Does not tag an issue (why this PR was done in the first place)
+- ❌ Gives no context or information as to why this PR was created or what was changed
+
 ---
 
-## ❓Why are we doing this?
+## ❓Why is this important?
 **That's a great question!**.   
 It links everything together and closes the original ticket which means it will automatically move the issue on the project board, and close it once the PR is merged. And then you will be able to see the finished issues on the **closed** board.      
        
