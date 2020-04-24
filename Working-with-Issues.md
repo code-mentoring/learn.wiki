@@ -30,7 +30,7 @@ Title: **some_changes**
 
 ---
 
-##  Why are we doing this ❓ 
+## ❓Why are we doing this?
 **That's a great question!**.   
 It links everything together and closes the original ticket which means it will automatically move the issue on the project board, and close it once the PR is merged. And then you will be able to see the finished issues on the **closed** board.      
        
