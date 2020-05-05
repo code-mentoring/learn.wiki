@@ -8,5 +8,6 @@
 - [Creating a new PR](https://github.com/code-mentoring/learn/wiki/Creating-a-new-Pull-Request)
 
 **Contributing**
+- [Join our team](https://github.com/code-mentoring/learn/wiki/Join-our-team)
 - [Contributing Guidelines](https://github.com/code-mentoring/learn/blob/develop/CONTRIBUTING.md)
 - [Working with our branches](https://github.com/code-mentoring/learn/wiki/Working-with-our-branches)
