@@ -70,7 +70,7 @@ maintainers for access to slack or to get a meeting invite.
 2. **Install [Yarn](https://yarnpkg.com/)** Check the website for information on how to install
 3. **Clone the project.** Git clone the project to somewhere you want to work on
 your local machine
-4. **Install Docker** This will be needed to run the project locally
+4. **Install Docker** This will be needed to run the database locally
 5. **Install dependencies**: Inside the *__root__* of the project, run `yarn` and wait for install
 6. Setup is complete 🎉!
 
