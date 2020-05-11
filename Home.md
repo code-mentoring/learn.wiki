@@ -70,21 +70,9 @@ maintainers for access to slack or to get a meeting invite.
 2. **Install [Yarn](https://yarnpkg.com/)** Check the website for information on how to install
 3. **Clone the project.** Git clone the project to somewhere you want to work on
 your local machine
-4. **Install Postgres database.** This will be needed to run the project locally
-5. **Setup database**
-   1. Create a user on your new Postgres database
-   2. Create a database called `code_mentoring_learning` in Postgres
-   3. Create your local development settings file under: `packages/api/config/development.yml`
-   4. Add the following to that file:
-   ```yml
-   db:
-     username: USER YOU JUST CREATED IN POSTGRESS
-     password: PASSWORD YOU USED
-    ```
-
-
-6. **Install dependencies**: Inside the *__root__* of the project, run `yarn` and wait for install
-7. Setup is complete 🎉!
+4. **Install Docker** This will be needed to run the project locally
+5. **Install dependencies**: Inside the *__root__* of the project, run `yarn` and wait for install
+6. Setup is complete 🎉!
 
 ## 🗺 Getting around / project structure
 Project CM is divided into 3 (currently) main packages.
