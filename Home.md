@@ -79,7 +79,7 @@ your local machine
 ``` 
 - _**packages/api**_ 
 ``` 
-   1. yarn seed    
+   1. yarn seed     // add fake/test data to the database
    2. yarn dev      // connect to database
 ``` 
 - _**packages/client**_
