@@ -71,22 +71,37 @@ maintainers for access to slack or to get a meeting invite.
 3. **Clone the project.** Git clone the project to somewhere you want to work on
 your local machine
 4. **Install Docker** This will be needed to run the database locally
-5. **Install dependencies && Set up the database**          
-- _**Inside the root of the project**_     
-```   
-   1. yarn install   // allow all dependencies to be installed      
-   2. yarn start-db  // start database
-``` 
-- _**packages/api**_ 
-``` 
-   1. yarn seed     // add fake/test data to the database
-   2. yarn dev      // connect to database
-``` 
-- _**packages/client**_
-``` 
-   1. yarn dev 
+5. **Install dependencies**     
+      
+- Inside the root of the project
 ```
-6. **Setup is complete 🎉!**
+    yarn install   // allow all dependencies to be installed      
+```
+6. **Starting database**             
+      
+- Inside the root of the project     
+       
+```   
+    yarn start-db  
+```       
+- packages/api 
+``` 
+    yarn seed     // add fake/test data to the database
+``` 
+
+7. **Starting Client/API servers**    
+          
+- packages/api    
+``` 
+   yarn dev 
+```
+ 
+- packages/client    
+``` 
+    yarn dev 
+```
+
+8. **Setup is complete 🎉!**
 
 ## 🗺 Getting around / project structure
 Project CM is divided into 3 (currently) main packages.
