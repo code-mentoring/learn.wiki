@@ -70,7 +70,14 @@ maintainers for access to slack or to get a meeting invite.
 2. **Install [Yarn](https://yarnpkg.com/)** Check the website for information on how to install
 3. **Clone the project.** Git clone the project to somewhere you want to work on
 your local machine
-4. **Install Docker** This will be needed to run the database locally
+4. **Install Docker** This will be needed to run the database locally       
+              
+   `For WSL users, please check below for references`
+- Docker Desktop is the easiest way to install: [reference](https://docs.docker.com/docker-for-windows/install-windows-home/)
+- Docker Toolbox is for older Mac and Windows systems that do not meet the requirements of Docker Desktop for Mac and Docker Desktop for Windows.     
+E.g. Docker Desktop only supports Windows Enterprise edition so people used Toolbox for Windows Home edition: [reference](https://docs.docker.com/toolbox/toolbox_install_windows/)
+- To upgrade your WSL version to WSL2: [reference](https://docs.microsoft.com/en-us/windows/wsl/install-win10#:~:text=Update%20to%20WSL%202,-To%20update%20to&text=Check%20your%20Windows%20version%20by,build%20is%20lower%20than%2019041)
+
 5. **Install dependencies**     
       
 - Inside the root of the project
