@@ -31,6 +31,8 @@ The backroom colleague is the  **[AuthService](https://github.com/code-mentoring
 Ok, so the website can authorize a user and determine where in the website they may access.     
 _**How does the website give the user a “badge” to represent this?**_
 
+---
+
 The badge in this case is a **[JSON Web Token](https://medium.com/ag-grid/a-plain-english-introduction-to-json-web-tokens-jwt-what-it-is-and-what-it-isnt-8076ca679843)** (JWT) which is stored in the user’s web browser’s Local Storage; see below example in Firefox:
 
  <img width="698" alt="image2" src="https://user-images.githubusercontent.com/49273582/87257916-1752c080-c46d-11ea-8c2f-a06a6fed3698.png">
