@@ -7,6 +7,9 @@
 **Issues/PRs**
 - [Creating a new PR](https://github.com/code-mentoring/learn/wiki/Creating-a-new-Pull-Request)
 
+**Authentication**
+- [Introduction](https://github.com/code-mentoring/learn/wiki/Authentication)
+
 **Testing**
 - [Testing Guidance](https://github.com/code-mentoring/learn/wiki/Testing-guidance)
 
